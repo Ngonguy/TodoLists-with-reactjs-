@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# TodoLists-with-reactjs-
+Simple &amp; elegant To-Do List app built with React.js and localStorage. Add, complete, edit, and delete tasks with a clean, responsive interface.
+>>>>>>> 004c234bbc29f70371f9409ba2d03297a203d8bf
